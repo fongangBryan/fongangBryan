@@ -30,7 +30,7 @@ Computer Science graduate based in **France 🇫🇷**, passionate about buildin
 - Learning **advanced DevOps, CI/CD & cloud** technologies
 - Strong experience with **FastAPI, Angular, Spring Boot & Django**
 - Bilingual: **French** & **English**
-- 🎯 **Open to a 12–24 month apprenticeship** (alternance), let's talk!
+- **Open to a 12–24 month apprenticeship** (alternance), let's talk!
 - Reach me at **[pol.fongang@gmail.com](mailto:pol.fongang@gmail.com)**
 
 <br clear="right"/>
@@ -59,7 +59,7 @@ Computer Science graduate based in **France 🇫🇷**, passionate about buildin
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
